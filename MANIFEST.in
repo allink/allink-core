@@ -33,6 +33,11 @@ recursive-include allink_core/core_apps/allink_teaser/locale *
 recursive-include allink_core/core_apps/allink_quote/locale *
 recursive-include allink_core/core_apps/allink_list_multicol/locale *
 recursive-include allink_core/core_apps/allink_image_svg/locale *
+recursive-include allink_core/apps/config/locale *
+recursive-include allink_core/apps/locations/locale *
+recursive-include allink_core/apps/news/locale *
+recursive-include allink_core/apps/partner/locale *
+recursive-include allink_core/apps/people/locale *
 
 recursive-include allink_core/core/migrations *
 recursive-include allink_core/core_apps/allink_styleguide/migrations *
@@ -51,5 +56,10 @@ recursive-include allink_core/core_apps/allink_teaser/migrations *
 recursive-include allink_core/core_apps/allink_quote/migrations *
 recursive-include allink_core/core_apps/allink_list_multicol/migrations *
 recursive-include allink_core/core_apps/allink_image_svg/migrations *
+
+recursive-include allink_core/core/customisation/dummy_new_app/templates *
+recursive-include allink_core/core/customisation/dummy_new_app/tests *
+recursive-include allink_core/core/customisation/dummy_fork_app_example/templates *
+recursive-include allink_core/core/customisation/dummy_fork_app_minimum/tests *
 
 recursive-exclude * *.pyc
